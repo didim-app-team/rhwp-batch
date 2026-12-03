@@ -1,0 +1,35 @@
+# Rust / Cargo
+target/
+**/*.rs.bk
+*.pdb
+
+# rhwp (원본 crate) 산출물·샘플·임시 디렉토리
+rhwp/output/
+rhwp/samples/
+rhwp/saved/*
+!rhwp/saved/blank2010.hwp
+rhwp/template/
+
+# rhwp-batch 샘플
+rhwp-batch/samples/
+
+# convert_all.sh 출력 (변환된 *.json 및 .assets/ 폴더)
+rhwp-batch/tests/output/
+
+# OS / 에디터
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+
+# 환경 / 비밀
+.env
+.env.*
+!.env.example
+
+# 로그·임시 파일
+*.log
+dist/
